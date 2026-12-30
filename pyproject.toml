@@ -1,0 +1,17 @@
+[project]
+name = "speed-detection"
+version = "0.1.0"
+requires-python = ">=3.14"
+dependencies = [
+    "huggingface-hub>=0.25",
+    "lap>=0.5.14",
+    "numpy>=2.0",
+    "opencv-python>=4.10",
+    "ultralytics>=8.4",
+]
+
+[dependency-groups]
+dev = [
+    "jupyter>=1.1.1",
+    "matplotlib>=3.11.2",
+]

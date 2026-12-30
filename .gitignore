@@ -1,0 +1,7 @@
+# Ignore everything except the files below
+/*
+!.gitignore
+!README.md
+!pyproject.toml
+!uv.lock
+!speed_estimation.py
